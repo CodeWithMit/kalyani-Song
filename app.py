@@ -326,7 +326,7 @@ while True:
 
     # EXIT
 
-    elif cmd == "7":
+    else:
 
 
         pygame.mixer.music.stop()
